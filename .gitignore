@@ -1,0 +1,12 @@
+# binaries
+/distkv
+/bin/
+dist/
+# profiles & test artifacts
+*.prof
+*.out
+histories/
+# editor/os
+.DS_Store
+.idea/
+.vscode/
